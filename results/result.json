@@ -1,0 +1,17 @@
+{
+ "name": "mm_moddrop",
+ "group": "MM_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.8268,
+ "chance": 0.6827,
+ "first10_loss": 0.38332,
+ "last10_loss": 0.05391,
+ "gpu_h": 0.011,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 13:37",
+ "notes": "ModDrop (Neverova et al. 2016): modality-specific CNN encoders, late fusion, modality dropout (each modality dropped with p 0.25, never both) during training; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.867, 0.819, 0.794], reference [0.889, 0.699, 0.46]; seed 777"
+}
